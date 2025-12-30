@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2 class="logo">Flowdash</h2>
+    <ul>
+      <li class="active">
+        <a href="index.html">Home</a>
+      </li>
+      <li>
+        <a href="analytics.html">Analytics</a>
+      </li>
+      <li>
+        <a href="projects.html">Projects</a>
+      </li>
+      <li>
+        <a href="reports.html">Reports</a>
+      </li>
+      <li>
+        <a href="settings.html">Profile</a>
+      </li>
+    </ul>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main">
+
+    <!-- Topbar -->
+    <header class="topbar">
+      <h1>Dashboard</h1>
+
+      <div class="user-box">
+        <img src="pic.jpeg" alt="Profile">
+        <span>Nivetha K</span>
+      </div>
+    </header>
+
+    <!-- Cards -->
+    <section class="cards">
+      <div class="card">
+        <p>Total Projects</p>
+        <h3>6</h3>
+      </div>
+      <div class="card">
+        <p>Skills Learned</p>
+        <h3>10+</h3>
+      </div>
+      <div class="card">
+        <p>Learning Progress</p>
+        <h3>75%</h3>
+      </div>
+    </section>
+
+    <!-- Charts -->
+    <section class="charts">
+
+      <!-- Weekly Learning -->
+      <div class="chart">
+        <p class="chart-title">Weekly Learning</p>
+
+        <div class="bar-chart">
+          <div class="bar" style="height:40%"></div>
+          <div class="bar" style="height:60%"></div>
+          <div class="bar" style="height:50%"></div>
+          <div class="bar" style="height:80%"></div>
+          <div class="bar" style="height:70%"></div>
+        </div>
+
+        <div class="bar-labels">
+          <span>Mon</span>
+          <span>Tue</span>
+          <span>Wed</span>
+          <span>Thu</span>
+          <span>Fri</span>
+        </div>
+      </div>
+
+      <!-- Skill Growth -->
+      <div class="chart">
+        <p class="chart-title">Skill Growth</p>
+
+        <div class="skill-growth">
+          <div class="growth">
+            <span>HTML</span>
+            <div class="line"><div class="fill html"></div></div>
+          </div>
+
+          <div class="growth">
+            <span>CSS</span>
+            <div class="line"><div class="fill css"></div></div>
+          </div>
+
+          <div class="growth">
+            <span>Python</span>
+            <div class="line"><div class="fill python"></div></div>
+          </div>
+
+          <div class="growth">
+            <span>Cybersecurity</span>
+            <div class="line"><div class="fill cyber"></div></div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+</div>
+
+</body>
+</html>

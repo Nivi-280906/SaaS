@@ -1,0 +1,448 @@
+/* =====================
+   GLOBAL RESET
+===================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #f5f6fa;
+  color: #000;
+}
+
+/* =====================
+   LAYOUT
+===================== */
+.dashboard {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* =====================
+   SIDEBAR
+===================== */
+.sidebar {
+  width: 230px;
+  background: linear-gradient(180deg, #7b5cff, #5a3fff);
+  color: #fff;
+  padding: 25px 20px;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar li {
+  margin-bottom: 10px;
+}
+
+.sidebar a {
+  display: block;
+  padding: 12px;
+  border-radius: 8px;
+  color: #fff;
+  text-decoration: none;
+}
+
+.sidebar li.active a,
+.sidebar a:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* =====================
+   MAIN CONTENT
+===================== */
+.main {
+  flex: 1;
+  padding: 25px;
+}
+
+/* =====================
+   TOP BAR
+===================== */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.user-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.user-box img {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* =====================
+   DASHBOARD / REPORT CARDS
+===================== */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.05);
+}
+
+.card p {
+  font-size: 14px;
+  color: #666;
+}
+
+.card h3 {
+  margin-top: 10px;
+  font-size: 22px;
+}
+
+/* =====================
+   CHARTS (DASHBOARD)
+===================== */
+.charts {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+}
+
+.chart {
+  background: #fff;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.05);
+}
+
+.chart-title {
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+/* Weekly Learning */
+.bar-chart {
+  height: 170px;
+  display: flex;
+  align-items: flex-end;
+  gap: 18px;
+  padding: 20px;
+  background: #eef0ff;
+  border-radius: 12px;
+}
+
+.bar {
+  width: 18px;
+  background: #7b5cff;
+  border-radius: 6px;
+}
+
+.bar-labels {
+  display: flex;
+  justify-content: space-around;
+  font-size: 12px;
+  margin-top: 8px;
+}
+
+/* Skill Growth */
+.skill-growth {
+  padding: 10px;
+}
+
+.growth {
+  margin-bottom: 15px;
+}
+
+.growth span {
+  font-size: 13px;
+}
+
+.line {
+  background: #ddd;
+  height: 6px;
+  border-radius: 10px;
+  margin-top: 6px;
+}
+
+.fill {
+  height: 100%;
+  border-radius: 10px;
+}
+
+.fill.html { width: 90%; background: #ff7a18; }
+.fill.css { width: 85%; background: #4facfe; }
+.fill.python { width: 75%; background: #43e97b; }
+.fill.cyber { width: 65%; background: #fa709a; }
+
+/* =====================
+   COMMON PAGE BOX
+===================== */
+.page-box {
+  background: #fff;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.05);
+}
+
+/* =====================
+   ANALYTICS PAGE
+===================== */
+.analytics-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.analytics-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.05);
+}
+
+.analytics-card.full {
+  grid-column: span 3;
+}
+
+.big-number {
+  font-size: 28px;
+  margin-top: 10px;
+}
+
+.muted {
+  color: #666;
+  font-size: 13px;
+}
+
+/* Focus Time */
+.focus-bar {
+  color: #fff;
+  padding: 8px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  font-size: 13px;
+}
+
+.focus-bar.web { width: 80%; background: #7b5cff; }
+.focus-bar.cyber { width: 65%; background: #fa709a; }
+.focus-bar.prog { width: 70%; background: #43e97b; }
+
+/* Category */
+.category {
+  margin-bottom: 12px;
+}
+
+.cat-line {
+  background: #ddd;
+  height: 6px;
+  border-radius: 10px;
+  margin-top: 6px;
+}
+
+.cat-fill {
+  height: 100%;
+  border-radius: 10px;
+}
+
+.f1 { width: 85%; background: #7b5cff; }
+.f2 { width: 60%; background: #4facfe; }
+.f3 { width: 70%; background: #fa709a; }
+
+/* Timeline */
+.timeline {
+  padding-left: 15px;
+  font-size: 14px;
+}
+
+.timeline li {
+  margin-bottom: 6px;
+}
+
+/* Badges */
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.badge {
+  background: #eef0ff;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+/* =====================
+   PROJECTS PAGE
+===================== */
+.simple-projects {
+  max-width: 750px;
+}
+
+.simple-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.simple-card h3 {
+  margin-bottom: 6px;
+}
+
+.simple-card p {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 6px;
+}
+
+.tech {
+  font-size: 12px;
+  color: #777;
+}
+
+.done {
+  font-size: 12px;
+  color: #2ecc71;
+  margin-right: 10px;
+}
+
+.ongoing {
+  font-size: 12px;
+  color: #f39c12;
+  margin-right: 10px;
+}
+
+.simple-card a {
+  font-size: 13px;
+  color: #7b5cff;
+  text-decoration: none;
+}
+
+.simple-card a:hover {
+  text-decoration: underline;
+}
+
+/* =====================
+   SETTINGS PAGE
+===================== */
+
+/* Section spacing */
+.settings-section {
+  margin-top: 25px;
+}
+
+/* Profile box */
+.profile-box {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.profile-img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.role {
+  font-size: 14px;
+  color: #555;
+}
+
+.about {
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+/* Section titles */
+.section-title {
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+/* Skills */
+.skill {
+  margin-bottom: 15px;
+}
+
+.skill span {
+  font-size: 14px;
+}
+
+/* Progress bar */
+.progress {
+  background: #e0e0e0;
+  height: 8px;
+  border-radius: 10px;
+  margin-top: 6px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  height: 100%;
+  border-radius: 10px;
+}
+
+/* Skill levels */
+.progress-bar.html {
+  width: 90%;
+  background: #ff7a18;
+}
+
+.progress-bar.css {
+  width: 85%;
+  background: #4facfe;
+}
+
+.progress-bar.python {
+  width: 75%;
+  background: #43e97b;
+}
+
+.progress-bar.cyber {
+  width: 65%;
+  background: #fa709a;
+}
+
+
+/* =====================
+   REPORTS PAGE
+===================== */
+.report-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+}
+
+.report-item:last-child {
+  border-bottom: none;
+}
+
+.pending {
+  font-size: 12px;
+  color: #f39c12;
+}
